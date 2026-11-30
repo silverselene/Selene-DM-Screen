@@ -37,11 +37,11 @@ catalog:
   '@tailwindcss/vite': ^4.3.5
   # Pinned to ^24 to match the documented Node 24+ runtime (Dockerfile build
   # stage + README); ^25 types drift ahead of the runtime we actually ship on.
-  '@types/node': ^24.19.2
-  '@types/react': ^19.3.0
+  '@types/node': ^24.19.4
+  '@types/react': ^19.3.3
   '@types/react-dom': ^19.3.0
   '@vitejs/plugin-react': ^6.1.1
-  lucide-react: ^1.72.0
+  lucide-react: ^1.81.0
   # Caret range (patch/minor within 19.x) — kept in step with the @types/react
   # range above. There is no expo in this workspace; the old exact-`19.1.0`
   # "because expo requires it" pin was stale and blocked React patch/security
@@ -53,8 +53,8 @@ catalog:
   # Single source of truth for the Vitest version across every package (see the
   # peer-hash hazard in CLAUDE.md: two copies drifting to different minors would
   # produce two `.pnpm` vitest instances and confusing symlink behavior).
-  vitest: ^5.1.1
-  vite: ^8.3.8
+  vitest: ^5.1.2
+  vite: ^8.4.0
 
 autoInstallPeers: false
 
