@@ -40,8 +40,8 @@ catalog:
   '@types/node': ^24.19.5
   '@types/react': ^19.3.4
   '@types/react-dom': ^19.3.0
-  '@vitejs/plugin-react': ^6.3.1
-  lucide-react: ^1.94.0
+  '@vitejs/plugin-react': ^6.4.0
+  lucide-react: ^1.96.0
   # Caret range (patch/minor within 19.x) — kept in step with the @types/react
   # range above. There is no expo in this workspace; the old exact-`19.1.0`
   # "because expo requires it" pin was stale and blocked React patch/security
@@ -54,7 +54,7 @@ catalog:
   # peer-hash hazard in CLAUDE.md: two copies drifting to different minors would
   # produce two `.pnpm` vitest instances and confusing symlink behavior).
   vitest: ^5.1.2
-  vite: ^8.4.4
+  vite: ^8.4.6
 
 autoInstallPeers: false
 
